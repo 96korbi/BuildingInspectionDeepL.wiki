@@ -1,3 +1,8 @@
 <img width="833" alt="image" src="https://user-images.githubusercontent.com/62209150/206943176-554bc9d0-a170-4393-9d7f-3bceccf27dee.png">
 
 Add more "class"-folders to the train folder.
+
+Run the Pytorch.py program
+`python Pytorch.py`
+
+Wait till the model training is finished. Depending on the number of training files and the computing power of the machine this can take a long time.
