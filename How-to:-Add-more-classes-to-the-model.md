@@ -3,6 +3,9 @@
 Add more "class"-folders to the train folder.
 
 Run the Pytorch.py program
-`python Pytorch.py`
+
+```python
+python Pytorch.py
+```
 
 Wait till the model training is finished. Depending on the number of training files and the computing power of the machine this can take a long time.
